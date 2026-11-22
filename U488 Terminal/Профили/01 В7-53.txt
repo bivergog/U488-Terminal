@@ -1,0 +1,11 @@
+﻿name=В7-53
+mode=0
+poll=B0
+query=B0
+query=B1
+send=U1A0G0
+send=U1A1G0
+send=V1A1G0
+send=R1A1G0
+send=G0
+send=G1
