@@ -1,8 +1,0 @@
-﻿name=Общие команды IEEE 488.2
-mode=2
-poll=*STB?
-query=*IDN?
-query=*STB?
-query=*ESR?
-query=*OPC?
-send=*CLS

@@ -1,7 +1,0 @@
-﻿name=Универсальный SCPI
-mode=1
-poll=READ?
-query=*IDN?
-query=READ?
-query=MEAS:VOLT:DC?
-query=SYST:ERR?
